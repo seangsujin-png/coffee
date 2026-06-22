@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Beans Coffee - Menu</title>
+    <style>
+
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #fcf8f2; 
+            color: #634832; 
+        }
+        header { 
+            background-color: #ef9ccf; 
+            color: white; 
+            padding: 30px 20px; 
+            text-align: center; 
+        }
+        nav { 
+            background-color: #634832; 
+            text-align: center; 
+            padding: 12px; 
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-weight: bold; 
+            font-size: 16px;
+        }
+        nav a:hover { 
+            color: #ffddb3; 
+        }
+        
+        /* Menu Layout Styles */
+        .container { 
+            max-width: 1000px; 
+            margin: 40px auto; 
+            padding: 20px; 
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #ef9ccf;
+            border-bottom: 3px solid #ef9ccf;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.2s;
+        }
+        
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-img-box {
+            width: 100%;
+            height: 200px;
+            background-color: #eaddcf; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ef9ccf;
+            font-weight: bold;
+        }
+
+        .menu-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+        }
+
+        .menu-info {
+            padding: 15px;
+        }
+
+        .menu-title-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .item-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4a3525;
+        }
+
+        .item-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #e4dfd9;
+        }
+
+        .item-description {
+            font-size: 14px;
+            color: #0a0a09;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: #4a3525; 
+            color: white; 
+            margin-top: 60px; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Our Coffee & Treats Menu</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- SECTION 1: COFFEE -->
+        <h2 class="section-title">Espresso & Coffee</h2>
+        <div class="menu-grid">
+            
+            <!-- Item 1 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/matcha.jpg" alt="matcha">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">matcha</span>
+                        <span class="item-price">$3.50</span>
+                    </div>
+                    <p class="item-description">Rich espresso shots topped with cold water and ice for a bold flavor.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Ice coffee caramel.jpg" alt="Ice coffee caramel"> 
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">ice coffee caramel</span>
+                        <span class="item-price">$2.99</span>
+                    </div>
+                    <p class="item-description">Balanced espresso combined with freshly steamed milk and a thin layer of foam.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/iced mocha.jpg" alt="iced mocha">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">iced mocha</span>
+                        <span class="item-price">$3.75</span>
+                    </div>
+                    <p class="item-description">Steamed milk with vanilla-flavored syrup, marked with espresso and caramel drizzle.</p>
+                </div>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Lemon tea.jpg" alt="Lemon tea">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Lemon tea</span>
+                        <span class="item-price">$2.50</span>
+                    </div>
+                    <p class="item-description">Rich espresso shots topped with cold water and ice for a bold flavor.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/𝐚𝐮𝐝𝐫𝐞𝐲.jpg" alt="𝐚𝐮𝐝𝐫𝐞𝐲">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">𝐚𝐮𝐝𝐫𝐞𝐲</span>
+                        <span class="item-price">$4.25</span>
+                    </div>
+                    <p class="item-description">Balanced espresso combined with freshly steamed milk and a thin layer of foam.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Passion Lemon tea.jpg" alt="Passion Lemon tea">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Passion Lemon tea</span>
+                        <span class="item-price">$2.75</span>
+                    </div>
+                    <p class="item-description">Steamed milk with vanilla-flavored syrup, marked with espresso and caramel drizzle.</p>
+                </div>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Blueburry tea.jpg" alt="Blueburry tea">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Blueburry tea</span>
+                        <span class="item-price">$3.50</span>
+                    </div>
+                    <p class="item-description">Smoothie and soft.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/chocolate milk.jpg" alt="chocolate milk">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">chocolate milk</span>
+                        <span class="item-price">$3.25</span>
+                    </div>
+                    <p class="item-description"> creamy and cocoa powder blended into cold or steamed milk. It's sweet, smooth, and perfect for kids</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/strawberry latte.jpg" alt="strawberry latte">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">strawberry latte</span>
+                        <span class="item-price">$3.75</span>
+                    </div>
+                    <p class="item-description">Chocolate, milk and strawberry puree</p>
+                </div>
+            </div>
+            <!-- Item 1 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Mint Chocolate Milk.jpg" alt="Mint Chocolate Milk">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Mint Chocolate Milk</span>
+                        <span class="item-price">$4.40</span>
+                    </div>
+                    <p class="item-description">Refreshing mint and rich chocolate</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Cookies & Cream Frappe.jpg" alt="Cookies & Cream Frappe">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Cookies & Cream Frappe</span>
+                        <span class="item-price">$5.25</span>
+                    </div>
+                    <p class="item-description">\Creamy oreo Milkshake with topped</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="img/Matcha Frappe.jpg" alt="Matcha Frappe">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Matcha Frappe</span>
+                        <span class="item-price">$3.75</span>
+                    </div>
+                    <p class="item-description">Smoothie and matcha puree</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SECTION 2: PASTRIES -->
+        <h2 class="section-title">Fresh Pastries</h2>
+        <div class="menu-grid">
+            
+            <!-- Item 4 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="/img/Butter Croisant.jpg" alt="Butter Croissant">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">Butter Croissant</span>
+                        <span class="item-price">$3.00</span>
+                    </div>
+                    <p class="item-description">Flaky, golden-brown pastry made with real French butter, baked fresh daily.</p>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="menu-card">
+                <div class="menu-img-box">
+                    <img src="/img/chocolate Brownie.jpg " alt="chocolate Brownie">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <span class="item-name">chocolate Brownie</span>
+                        <span class="item-price">$4.00</span>
+                    </div>
+                    <p class="item-description">Rich and fudgy chocolate brownie served warm, perfect with a hot coffee.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Cozy Beans Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

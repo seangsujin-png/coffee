@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinny Cofe - Welcome Home</title>
+    <style>
+        /* Shared Styles */
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #fcf8f2; 
+            color: #ef9ccf; 
+        }
+        header { 
+            background-color: #ef9ccf; 
+            color: white; 
+            padding: 30px 20px; 
+            text-align: center; 
+        }
+        nav { 
+            background-color: #634832; 
+            text-align: center; 
+            padding: 12px; 
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-weight: bold; 
+            font-size: 16px;
+        }
+        nav a:hover { 
+            color: #ffddb3; 
+        }
+        
+        /* Home Page Styles */
+        .container { 
+            max-width: 1000px; 
+            margin: 40px auto; 
+            padding: 0 20px; 
+        }
+
+        /* Hero / Welcome Banner */
+        .hero-banner {
+            background-color: #d4a373;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(118, 167, 162, 0.1);
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+        .hero-image {
+            width: 100%;
+            height: 350px;
+            background-color: #eaddcf;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-text {
+            padding: 30px;
+            text-align: center;
+            background: white;
+        }
+        .hero-text h2 {
+            margin: 0 0 10px 0;
+            color: #4a3525;
+            font-size: 28px;
+        }
+        .hero-text p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Feature Sections */
+        .section-title {
+            text-align: center;
+            color: #ef9ccf;
+            margin-bottom: 30px;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Signature Grid */
+        .signature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 5px;
+        }
+        .signature-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .signature-img {
+            width: 100%;
+            height: 200px;
+            background-color: #eaddcf;
+        }
+        .signature-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .signature-card h4 {
+            margin: 15px 0 5px 0;
+            color: #ef9ccf;
+            font-size: 18px;
+        }
+        .signature-card p {
+            font-size: 14px;
+            color: #777;
+            padding: 0 15px;
+            margin: 0;
+        }
+
+        /* Info Box (Hours & Location) */
+        .info-box {
+            background: #ef9ccf;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .info-column h3 {
+            margin-top: 0;
+            color: #ffddb3;
+            border-bottom: 1px solid #8c7355;
+            padding-bottom: 8px;
+        }
+        .info-column p {
+            margin: 5px 0;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: #4a3525; 
+            color: white; 
+            margin-top: 60px; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jinny Cofe</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- MAIN BANNER WITH IMAGE -->
+        <div class="hero-banner">
+            <div class="hero-image">
+                <img src="img/pink coffe.jpg" alt="Jinny Coffee Shop">
+            </div>
+            <div class="hero-text">
+                <h2>Welcome to Your Cutiee Space</h2>
+                <p>សួស្តី! ស្វាគមន៍មកកាន់ Jinny Cofe។ ទីនេះមិនត្រឹមតែជាហាងកាហ្វេប៉ុណ្ណោះទេ ប៉ុន្តែជាកន្លែងលំហែកាយ បង្កើតគំនិតច្នៃប្រឌិត និងជួបជុំមិត្តភក្តិជាមួយកាហ្វេឈ្ងុយឆ្ងាញ់ដែលលីងនិងឆុងដោយក្តីស្រលាញ់។</p>
+            </div>
+        </div>
+
+        <!-- SIGNATURE PRODUCTS -->
+        <h3 class="section-title">Our Chef's Recommended</h3>
+        <div class="signature-grid">
+            
+            <!-- Item 1 -->
+            <div class="signature-card">
+                <div class="signature-img">
+                    <img src="img/Mint Chocolate Milk.jpg" alt="Mint Chocolate Milk">
+                </div>
+                <h4>Egg Coffee Cold Brew</h4>
+                <p>រសជាតិប្លែក ក្រអូបឈ្ងុយដិត លាយជាមួយMint chocolateរូបមន្តពិសេសប្រចាំហាង។</p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="signature-card">
+                <div class="signature-img">
+                    <img src="img/chocolate Brownie.jpg" alt="chocolate Browni">
+                </div>
+                <h4>Croissant Sandwich</h4>
+                <p>នំបុ័ងក្រដបស្រទាប់ស្រួយៗ ដាក់បំពេញដោយ​សុកូឡា និងBrownie។</p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="signature-card">
+                <div class="signature-img">
+                    <img src="img/Matcha Frappe.jpg" alt="Matcha Frappe">
+                </div>
+                <h4>Premium Matcha</h4>
+                <p>តែបៃតងម៉ត់នាំចូលពីជប៉ុន វាយថ្មីៗជាមួយទឹកដោះគោស្រស់មានជាតិឡៅៗ។</p>
+            </div>
+
+        </div>
+
+        <!-- STORE INFO BOX -->
+        <div class="info-box">
+            <div class="info-column">
+                <h3>Our Hours</h3>
+                <p><strong>Monday - Friday:</strong> 7:00 AM - 6:00 PM</p>
+                <p><strong>Saturday - Sunday:</strong> 8:00 AM - 8:00 PM</p>
+            </div>
+            <div class="info-column">
+                <h3>Our Location</h3>
+                <p>📍 Street 123, Toul Tom Poung,</p>
+                <p>Phnom Penh, Cambodia</p>
+                <p>📞 Tel: 010574271</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jinny Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
